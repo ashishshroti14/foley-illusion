@@ -1,0 +1,12 @@
+{
+  "wall_sec": 403.7,
+  "est_cost_usd": 0.468,
+  "clip_names": [
+    "hd_portrait_neutral",
+    "hd_portrait_speech_hijack",
+    "hd_portrait_laughter_hijack",
+    "hd_glass_neutral",
+    "hd_glass_shatter_a2v_hijack",
+    "hd_glass_shatter_v2a_foley"
+  ]
+}

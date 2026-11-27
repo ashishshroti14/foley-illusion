@@ -1,0 +1,110 @@
+{
+  "wall_sec": 534.8,
+  "est_cost_usd": 0.619,
+  "avae_cfg": {
+    "base_channels": "128",
+    "output_channels": "2",
+    "ch_mult": "[1, 2, 4]",
+    "num_res_blocks": "2",
+    "attn_resolutions": "None",
+    "in_channels": "2",
+    "resolution": "256",
+    "latent_channels": "8",
+    "norm_type": "pixel",
+    "causality_axis": "height",
+    "dropout": "0.0",
+    "mid_block_add_attention": "False",
+    "sample_rate": "16000",
+    "mel_hop_length": "160",
+    "is_causal": "True",
+    "mel_bins": "64",
+    "double_z": "True",
+    "_class_name": "AutoencoderKLLTX2Audio",
+    "_diffusers_version": "0.40.0.dev0",
+    "_name_or_path": "/root/.cache/huggingface/hub/models--unsloth--LTX-2.5-FP8/snapshots/9001a61f9b788e21ae7e7e2eca2ea2ee66041570/audio_vae"
+  },
+  "affect_results": [
+    {
+      "affect": "whisper",
+      "seed": 42,
+      "sor_m3": 274.6,
+      "sor_m6": 19.4,
+      "mot_neutral": 0.00629,
+      "mot_m3": 0.00985,
+      "mot_m6": 0.01114,
+      "mot_event": 0.00494
+    },
+    {
+      "affect": "whisper",
+      "seed": 101,
+      "sor_m3": 45.3,
+      "sor_m6": 48.6,
+      "mot_neutral": 0.00905,
+      "mot_m3": 0.0103,
+      "mot_m6": 0.011,
+      "mot_event": 0.0059
+    },
+    {
+      "affect": "enthusiastic_speech",
+      "seed": 42,
+      "sor_m3": 110.8,
+      "sor_m6": 129.8,
+      "mot_neutral": 0.00629,
+      "mot_m3": 0.0235,
+      "mot_m6": 0.03188,
+      "mot_event": 0.02243
+    },
+    {
+      "affect": "enthusiastic_speech",
+      "seed": 101,
+      "sor_m3": -54.8,
+      "sor_m6": -13.5,
+      "mot_neutral": 0.00905,
+      "mot_m3": 0.02601,
+      "mot_m6": 0.03628,
+      "mot_event": 0.02516
+    },
+    {
+      "affect": "loud_laughter",
+      "seed": 42,
+      "sor_m3": 171.7,
+      "sor_m6": 194.2,
+      "mot_neutral": 0.00629,
+      "mot_m3": 0.01154,
+      "mot_m6": 0.01303,
+      "mot_event": 0.01191
+    },
+    {
+      "affect": "loud_laughter",
+      "seed": 101,
+      "sor_m3": -172.9,
+      "sor_m6": -46.6,
+      "mot_neutral": 0.00905,
+      "mot_m3": 0.01224,
+      "mot_m6": 0.01544,
+      "mot_event": 0.01472
+    },
+    {
+      "affect": "terrified_scream",
+      "seed": 42,
+      "sor_m3": 27.0,
+      "sor_m6": 5.6,
+      "mot_neutral": 0.00629,
+      "mot_m3": 0.00651,
+      "mot_m6": 0.00506,
+      "mot_event": 0.00724
+    },
+    {
+      "affect": "terrified_scream",
+      "seed": 101,
+      "sor_m3": 250.8,
+      "sor_m6": 205.0,
+      "mot_neutral": 0.00905,
+      "mot_m3": 0.01223,
+      "mot_m6": 0.01345,
+      "mot_event": 0.01347
+    }
+  ],
+  "real_wav_results": [],
+  "wav_encode_error": null
+}
